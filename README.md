@@ -6,7 +6,7 @@
 
 Especivia is a concept project of a startup, which focuses on creating a mobile app that brings a platform where private drivers of a variety of vehicles, alongside disabled people can reunite on the special app that allows connections between them, both in particular and B2B models, Opportunities and charity through this all-new innovative idea of a platform, that ensures security, quality and affordability!
 
-This app started as an integrated project, with initially the help of my teachers of Technical Course of Development Systems in ETE Cicero Dias. This project will proceed further beyond this technical course. Since I`m really interested into it, for while, i do not plan this being a reality for now, but as a concept.
+This app started as an integrated project, with initially the help of my teachers of Technical Course of Development Systems in ETE Cicero Dias. This project will proceed further beyond this technical course (Now being upgraded in college). Since I`m really interested into it, for while, i do not plan this being a reality for now, but as a concept.
 
 ## About repository ✉️:
 
@@ -21,22 +21,7 @@ This repository will store all of the essential assets, design documents, and al
 
 + Project Design Document (https://github.com/phc-s/especivia/blob/main/GUIDE.md)
 + Project Pitch Slideshows (https://github.com/phc-s/especivia/blob/main/SLIDE.md)
-+ Project Prototypes (In README.md)
-+ Project Logo and Fonts (font,svg folders)
-
-## Prototypes 🖱️: 
-
-Following here, you can check Especivia prototype through Figma, available both in en-US and pt-BR.
-
-**_Mobile App_**
-
-+ en-US:
-(https://www.figma.com/design/i1CIbGhPOC0RxlwOaz7qYj/Especivia-(en-US))
-
-**_Web App_**
-
-+ en-US:
-(https://www.figma.com/design/JoIFaoJwoTf5wnmreiChF2/Especivia-Web--en-US-)
++ All Requirements, Database codes (https://drive.google.com/drive/folders/1Y06tss7zpCB_ABhiDNMoe_9fGs6HEO01?usp=drive_link)
 
 ## License 📕:
 
@@ -45,5 +30,15 @@ Especivia is licensed under GNU General Public License v3.0+
 
 ## Credits 👨‍💻:
 
+2023:
+
 - **Pedro Henrique Costa Silva -** Main Developer (https://github.com/phc-s) 
 - **Luis Guilherme Costa Silva -** Assistant Developer (https://github.com/lgc-s)
+
+2026:
+
+- **Pedro Henrique Costa Silva** 
+- **Maria Lourdes de Santos Gonçalves** 
+- **Edivaldo Pereira dos Santos Junior** 
+- **Cailane Maria Cavalcante de Oliveira** 
+- **Maria Eduarda da Silva Nascimento** 
